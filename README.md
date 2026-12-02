@@ -4,7 +4,13 @@
 
 > 📦 本仓库的 GitHub 远端（`MCRYII/antigravity-custom-themes`）为主发行包与源码分发仓：全部主题样式与切换引擎均以 Token 化单文件形式内置于 `current.js` 中，开箱即用。
 
-[![下载最新发行版 v2.3.4](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.4%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+[![下载最新发行版 v2.3.5](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.5%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+
+---
+
+## ⚡ v2.3.5 核心修复
+
+- **修复 AI 操作内置浏览器时自定义主题遮挡网页内容的问题**：将第 1 节全屏渐变底漆由 `html` 迁移至 `html::before`（`z-index: -1`），并在 `current.js` 中实时追踪宿主三层栈 `[data-browser-hole]` 占位矩形，通过 `clip-path` 动态镂空背景层；同时为第 11.6 / 19.8 节含激活浏览器洞的容器保留透明豁免，确保 `WebContentsView` 降级到 `z=0`（AI 操作内置浏览器或浮层弹出）时网页内容清晰可见，且上方浮动提示条与四周主题渐变完全不受影响。
 
 ---
 
@@ -17,7 +23,7 @@
 
 ## 🚀 一键安装
 
-1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.4.zip` 并解压到任意目录
+1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.5.zip` 并解压到任意目录
 2. **双击 `install.bat`**（需已安装官方 Antigravity；若客户端正在运行，脚本会提示自动关闭）
 3. 启动 Antigravity，在 **Settings → Appearance** 中选择深浅外观，点击**顶栏胶囊按钮**切换主题，即刻生效
 
