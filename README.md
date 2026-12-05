@@ -4,7 +4,14 @@
 
 > 📦 本仓库的 GitHub 远端（`MCRYII/antigravity-custom-themes`）为主发行包与源码分发仓：全部主题样式与切换引擎均以 Token 化单文件形式内置于 `current.js` 中，开箱即用。
 
-[![下载最新发行版 v2.3.5](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.5%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+[![下载最新发行版 v2.3.6](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.6%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+
+---
+
+## ⚡ v2.3.6 核心修复
+
+- **适配 Antigravity 新版自绘顶栏与窗口控制按钮**：`current.js` 检测到宿主启用 `window.electronNative.customWindowControls === true` 时，彻底跳过旧版 `setTitleBarOverlay` 劫持、强制着色及模态遮罩套色逻辑，并自动锚定新版顶部横条（`data-ag-custom-titlebar="true"`）同步透明化、前景色与卸除四色极光顶部 34px 硬色带，确保 Windows 本地窗口与 WSL 窗口顶栏均完整透出渐变且保护原生窗口控制按钮交互态；旧版/SSH 窗口继续保留兼容逻辑。
+- **看图模态回归原版逻辑**：移除不透明实底遮罩覆盖与顶部居中悬浮胶囊坞改写，恢复原版半透明遮罩与右上角三个独立圆形按钮的原生位置，同时保留圆钮实体底色与底部缩放胶囊的高对比度主题配色。
 
 ---
 
@@ -23,7 +30,7 @@
 
 ## 🚀 一键安装
 
-1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.5.zip` 并解压到任意目录
+1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.6.zip` 并解压到任意目录
 2. **双击 `install.bat`**（需已安装官方 Antigravity；若客户端正在运行，脚本会提示自动关闭）
 3. 启动 Antigravity，在 **Settings → Appearance** 中选择深浅外观，点击**顶栏胶囊按钮**切换主题，即刻生效
 
