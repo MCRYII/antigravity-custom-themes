@@ -4,7 +4,13 @@
 
 > 📦 本仓库的 GitHub 远端（`MCRYII/antigravity-custom-themes`）为主发行包与源码分发仓：全部主题样式与切换引擎均以 Token 化单文件形式内置于 `current.js` 中，开箱即用。
 
-[![下载最新发行版 v2.3.7](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.7%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+[![下载最新发行版 v2.3.8](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E4%B8%8B%E8%BD%BD-v2.3.8%20%E6%9C%80%E6%96%B0%E5%8F%91%E8%A1%8C%E7%89%88-2EA043)](https://github.com/MCRYII/antigravity-custom-themes/releases/latest)
+
+---
+
+## v2.3.8 核心修复
+
+- **修复 Antigravity 2.39.0 右上角 Inset Shell 实底色块问题**：在 6 款浅色母版及 6 款深色变体的第 2 节与第 8 节中，针对 2.39.0 新增的 `bg-[var(--shell-canvas)]` 容器、`[data-testid="window-controls-reserve"]`、`[data-testid="legacy-window-controls-reserve"]` 及 `[data-testid="right-cluster-fade"]` 渐隐边执行定向透明化（保留全局 `--shell-canvas` 不被改写，避免污染深色侧栏 `--sidebar` 继承链）；同时在 `[data-testid="custom-window-controls"]` 局部恢复 `--secondary` 悬停柔光，确保最小化 / 最大化按钮悬停清晰且不污染关闭按钮原生红色悬停态。
 
 ---
 
@@ -18,7 +24,7 @@
 
 ## 🚀 一键安装
 
-1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.7.zip` 并解压到任意目录
+1. 从 [**Releases · 最新发行版**](https://github.com/MCRYII/antigravity-custom-themes/releases/latest) 下载 `antigravity-custom-themes-v2.3.8.zip` 并解压到任意目录
 2. **双击 `install.bat`**（需已安装官方 Antigravity；若客户端正在运行，脚本会提示自动关闭）
 3. 启动 Antigravity，在 **Settings → Appearance** 中选择深浅外观，点击**顶栏胶囊按钮**切换主题，即刻生效
 

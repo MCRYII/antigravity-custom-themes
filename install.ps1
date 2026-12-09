@@ -20,7 +20,7 @@ $Anchors         = @(
     "void win.loadURL(url);"
 )
 $Payloads        = @('current.css', 'current.js')
-$CurrentVersion  = 'v2.3.7'
+$CurrentVersion  = 'v2.3.8'
 $Repo            = 'MCRYII/antigravity-custom-themes'
 $ReleasesUrl     = "https://github.com/$Repo/releases/latest"
 
